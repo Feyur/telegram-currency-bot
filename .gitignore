@@ -1,0 +1,18 @@
+# Личные и временные файлы
+admins.json
+*.log
+*.tmp
+bot.log
+bot_activity.log
+last_rates.json
+waiting_admin.txt
+waiting_markup.txt
+
+# Системные файлы macOS и Linux
+.DS_Store
+Thumbs.db
+
+# Бэкапы и временные версии
+*.bak
+*.swp
+*.save
